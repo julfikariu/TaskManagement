@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/TaskManagement.Api/">
+    <Project Path="TaskManagement.Api/TaskFlowAPI.csproj" />
+  </Folder>
+  <Project Path="Notification.Service/Notification.Service.csproj" />
+  <Project Path="TaskManagement.Contracts/TaskManagement.Contracts.csproj" />
+</Solution>
